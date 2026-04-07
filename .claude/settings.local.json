@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m venv /home/efren/workspace/projects_personal/ventas/.venv)",
+      "Bash(/home/efren/workspace/projects_personal/ventas/.venv/bin/pip install:*)",
+      "Bash(/home/efren/workspace/projects_personal/ventas/.venv/bin/python:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(pip install:*)",
+      "Bash(python3 -m venv .venv)",
+      "Bash(.venv/bin/pip install:*)",
+      "Bash(.venv/bin/python3:*)"
+    ]
+  }
+}
